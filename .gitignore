@@ -1,0 +1,23 @@
+# 安全凭证
+.env
+
+# 运行日志
+logs/
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# 大量生成的本地语料 (让用户自己运行脚本生成)
+data/*.json
+data/*.txt
+!data/.gitkeep
+
+# IDE 配置文件
+.idea/
+.vscode/
+.DS_Store

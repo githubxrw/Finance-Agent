@@ -1,0 +1,13 @@
+# 系统全局配置
+llm:
+  mode: "api"               # 可选: api, local
+  model_name: "qwen-plus"
+  temperature: 0.0
+
+vector_db:
+  host: "localhost"
+  port: "19530"
+  collection_name: "finance_compliance_db"
+
+embedding:
+  model_path: "/mnt/e/LLM/Models_Cache/AI-ModelScope/bge-small-zh-v1.5"
